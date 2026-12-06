@@ -1,0 +1,12 @@
+/Users/e.b./Downloads/04.Exercise-Continuous-Integration-Resources/02-House-Renting-System-App/HouseRentingSystem.Services/bin/Debug/net8.0/HouseRentingSystem.Services.deps.json
+/Users/e.b./Downloads/04.Exercise-Continuous-Integration-Resources/02-House-Renting-System-App/HouseRentingSystem.Services/bin/Debug/net8.0/HouseRentingSystem.Services.runtimeconfig.json
+/Users/e.b./Downloads/04.Exercise-Continuous-Integration-Resources/02-House-Renting-System-App/HouseRentingSystem.Services/bin/Debug/net8.0/HouseRentingSystem.Services.dll
+/Users/e.b./Downloads/04.Exercise-Continuous-Integration-Resources/02-House-Renting-System-App/HouseRentingSystem.Services/bin/Debug/net8.0/HouseRentingSystem.Services.pdb
+/Users/e.b./Downloads/04.Exercise-Continuous-Integration-Resources/02-House-Renting-System-App/HouseRentingSystem.Services/obj/Debug/net8.0/HouseRentingSystem.Services.csproj.AssemblyReference.cache
+/Users/e.b./Downloads/04.Exercise-Continuous-Integration-Resources/02-House-Renting-System-App/HouseRentingSystem.Services/obj/Debug/net8.0/HouseRentingSystem.Services.GeneratedMSBuildEditorConfig.editorconfig
+/Users/e.b./Downloads/04.Exercise-Continuous-Integration-Resources/02-House-Renting-System-App/HouseRentingSystem.Services/obj/Debug/net8.0/HouseRentingSystem.Services.AssemblyInfoInputs.cache
+/Users/e.b./Downloads/04.Exercise-Continuous-Integration-Resources/02-House-Renting-System-App/HouseRentingSystem.Services/obj/Debug/net8.0/HouseRentingSystem.Services.AssemblyInfo.cs
+/Users/e.b./Downloads/04.Exercise-Continuous-Integration-Resources/02-House-Renting-System-App/HouseRentingSystem.Services/obj/Debug/net8.0/HouseRentingSystem.Services.csproj.CoreCompileInputs.cache
+/Users/e.b./Downloads/04.Exercise-Continuous-Integration-Resources/02-House-Renting-System-App/HouseRentingSystem.Services/obj/Debug/net8.0/HouseRentingSystem.Services.dll
+/Users/e.b./Downloads/04.Exercise-Continuous-Integration-Resources/02-House-Renting-System-App/HouseRentingSystem.Services/obj/Debug/net8.0/HouseRentingSystem.Services.pdb
+/Users/e.b./Downloads/04.Exercise-Continuous-Integration-Resources/02-House-Renting-System-App/HouseRentingSystem.Services/obj/Debug/net8.0/HouseRentingSystem.Services.genruntimeconfig.cache
